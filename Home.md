@@ -10,7 +10,7 @@ Details on [Arduino kit requirements](https://github.com/entertainmenttechnology
     
 And some [extra resources](https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Spring2022/wiki/Resources).    
   
-The browser version of [our Slack channel is here](https://mtec2280-spring22.slack.com) (though installing the app is recommended).     
+The browser version of [our Slack channel is here](https://mtec2280-spring2022.slack.com) (though installing the app is recommended).     
   
 For office hours with your prof, schedule via [Calendly](https://calendly.com/aberkoy).  
   
