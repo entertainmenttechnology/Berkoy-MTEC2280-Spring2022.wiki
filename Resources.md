@@ -28,7 +28,8 @@
 [Lady Ada](http://www.ladyada.net/learn/arduino/)  
 [Spark Fun](https://learn.sparkfun.com/tutorials)            
 [Instructables](https://www.instructables.com/circuits/arduino/projects/)        
-[Make Magazine](https://makezine.com/projects/) 
+[Make Magazine](https://makezine.com/projects/)   
+[Hackaday](https://hackaday.io/) 
    
    
 ### Books     
