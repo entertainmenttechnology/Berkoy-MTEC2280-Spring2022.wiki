@@ -1,0 +1,38 @@
+## Due Wednesday, 2/2 
+
+### **Getting Situated** 
+* **[Join our Slack channel](https://mtec2280-spring2022-slack.com)** if you have not already done so. If you did not receive an invitation, email me at aberkoy@citytech.cuny.edu . It is recommended that you install the Slack app on your computer (and optionally on your phone as well), rather than accessing through the browser. Set your notifications to ensure that you are getting alerts to messages. You can modify notifications further and choose "snoozing" times.       
+* **Download [Processing](https://processing.org/download/) version 3.5.4** before our next class on Wednesday. Do not download the 4.0 beta version, as it will not be compatible with everything we are doing. Note that this is a free application, and you can bypass the donation requests.  
+* **Review our syllabus** and familiarize yourself with the plan and protocols. If you have questions, please send me a DM on Slack.  
+* **Review your schedule**, and allocate blocks of time for our class and time for outside homework, budgeting an extra 3-5 hours per week. I recommend that you schedule these blocks of time for all of your classes, so that you can manage your time effectively, balancing school work with free time and the rest of your life. If you do not have a planner already, I highly recommend starting a digital planner such as Google calendar (or a paper calendar if you prefer scheduling by hand).
+  
+## Due Monday, 2/7  
+
+### **Read and Do**
+_Read and do the exercises in the following chapters. **Code along in Processing**-- do not just read the book!_
+
+In "Learning Processing" by Daniel Shiffman (Second Edition, 2015):  
+* Introduction (Pages xi-xxii)  
+* Chapter 1: Pixels (Pages 3-17)  
+* Chapter 2: Processing  (Pages 19-31) 
+
+_Note that info on where to find Learning Processing is posted to Slack._
+  
+### **Short Study #1: Beginning to Draw with Code**
+Brainstorm a concept/theme that you would like to explore for a series of drawings made with code, to develop through weekly "short studies" with increasing complexity. For this first sketch of the series, create a static drawing in Processing using 2D primitive shapes.   
+ 
+_Projects must include:_ 
+* A canvas size of 1080x720
+* At least 3 different types of primitives 
+* Variation in stroke weight and fill color
+* A title for the drawing
+
+At the top of your sketch (the code-sketch, not the canvas output), add your name and the drawing's title as a //comment. (For example: //A Fantastic Funny Bone by Allison Berkoy)    
+
+Save the completed sketch as "SS1_[Title]" (for example, "SS1_FunnyBone"). This creates a .pde file within a folder of the same name. Compress the _folder_ into a .zip file. Send the .zip to me as a DM on Slack **before the beginning of class on 2/7** and also have the sketch ready to show for that class.    
+  
+## What We Looked at 
+
+
+  
+  
