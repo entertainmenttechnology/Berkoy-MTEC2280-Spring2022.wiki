@@ -1,6 +1,3 @@
-_draft in progress_
-
-
 ## **MTEC 2280: INS AND OUTS**   
   
 Emerging Media Technologies   
