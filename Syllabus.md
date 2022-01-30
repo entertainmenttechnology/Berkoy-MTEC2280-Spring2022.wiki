@@ -42,7 +42,7 @@ By the end of the course students will be able to:
 * conduct and integrate independent technical research into project development.     
   
 ###  COURSE STRUCTURE  
-The course combines lectures/presentations, critiques/discussions, and lab/studio time. Typically, students work on technical exercises each week, in conjunction with creative short study projects integrating these techniques. There will be two larger projects during the semester- a midterm and final project- largely independently-driven, with iterative project development. Each student will also research and give a short presentation on an artist, designer, collective, or company making interactive work with physical computing.           
+The course combines lectures/presentations, critiques/discussions, and lab/studio time. Typically, students work on technical exercises each week, in conjunction with creative short study projects integrating these techniques. There will be two larger projects during the semester- a midterm and final project- largely independently-driven, with iterative project development.            
   
 Our class will run in **hybrid modality**. In the first half of the semester, when our work is entirely screen-based, we will meet synchronously **online** via Zoom-- in a combination of full-class meetings, small-group breakout sessions, and one-on-one meetings. In the second half of the semester, when we begin to integrate more physical materials into our interactive work, we will meet sometimes on Zoom and sometimes **in person** in Voorhees V-225 on select dates. Please check the calendar below regularly and carefully for the meeting modality, which will be updated as needed.   
   
@@ -90,10 +90,9 @@ By signing up for this class, you are making a **commitment to fully participate
 ## GRADING    
 **COURSE GRADING**  
 * Participation: 20%  
-* Weekly "Short Study" Assignments: 30%  
+* Weekly "Short Study" Assignments: 35%  
 * Midterm Project: 20%  
 * Final Project: 25%      
-* Artist/Designer Research Presentation: 5%
          
 Participation will be graded out of 3 points:   
 3 = full participation: fully present, on task, and supportive of classmates throughout the class session.   
