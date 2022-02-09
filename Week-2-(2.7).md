@@ -30,4 +30,4 @@ Hint: See p.42 in Learning Processing for description of keyPressed() and mouseP
 
   
 ## What We Looked at
-   
+ [Short doc](https://vimeo.com/98960229) on computer art pioneer [Lillian Schwartz](http://lillian.com/)   
