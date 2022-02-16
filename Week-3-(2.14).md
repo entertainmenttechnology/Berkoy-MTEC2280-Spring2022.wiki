@@ -27,11 +27,11 @@ Building upon your chosen theme, create a responsive drawing in Processing invol
 **For even more (optional) challenge:** 
 * Try nested loops! Check out demo 5 and refer to this great [video](https://youtu.be/H7frvcAHXps) by Dan Shiffman to help wrap your head around it.  _Words of warning: loops can be very processing intensive, depending on how you craft them. Pay extra attention to not crash out (and do save often)._ :)  
    
-**Label your sketch "SS3_TitleOfSketch" (for example, "SS3_UnicornDream"). Within the folder, you should have a .pde file with a matching name ("SS3_UnicornDream.pde). Push the sketch to your GitHub repository-- see below for getting set up.**   
+**Label your sketch "SS3_TitleOfSketch" (for example, "SS3_UnicornDream"). Within the folder, you should have a .pde file with a matching name ("SS3_UnicornDream.pde). ~Push the sketch to your GitHub repository-- see below for getting set up.~ [Update: Submit via DM again for this week. We will push GitHub set up to the following week.]**   
   
 
 ### **Get Set Up on GitHub:** 
-We will discuss this process on Wednesday, 2/16. Hang tight until then.      
+~We will discuss this process on Wednesday, 2/16. Hang tight until then.~ [Update: moving this to the following week!]      
 
     
 
