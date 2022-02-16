@@ -36,5 +36,6 @@ Building upon your chosen theme, create a responsive drawing in Processing invol
     
 
 ## What We Looked at  
+[Matrix iii](https://youtu.be/ZrKgyY5aDvA) by computer motion graphics pioneer [John Whitney](https://www.awn.com/mag/issue2.5/2.5pages/2.5moritzwhitney.html). (1972) 
 
   
