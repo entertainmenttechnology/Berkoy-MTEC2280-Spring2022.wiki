@@ -20,6 +20,7 @@ _Find details on Slack for accessing our Zoom meetings._
 [Week 1 (8.31)](https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Spring2022/wiki/Week-1-(1.31))    
 [Week 2 (2.7)](https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Spring2022/wiki/Week-2-(2.7))       
 [Week 3 (2.14)](https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Spring2022/wiki/Week-3-(2.14))  
+[Week 4 (2.23)](https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Spring2022/wiki/Week-4-(2.23))  
   
 ## Student Repos:  
 _Coming soon._
