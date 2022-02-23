@@ -1,0 +1,32 @@
+## Due Monday, 2/28  
+
+### **Read and Do:**
+
+_Read and do the exercises in the following chapters. Code along in Processing-- do not just read the book!_
+
+In "Make: Getting Started with Processing" by Casey Reas and Ben Fry (Maker Media, 2015):         
+Chapter 7: Media      
+Chapter 8: Motion, through page 112 (through section 9-11 "Triggering Timed Events")           
+  
+For added/optional study, I also recommend Chapter 6: Translate, Rotate, Scale.         
+
+_Note the book switch for this week, and find the link on Slack. Portions of the above will be review, while most of it will be new._  
+    
+
+### **Short Study #4: Text + Image**
+Building upon your chosen theme, create a responsive sketch in Processing including:    
+* At least one external image file: .jpg or .png.  
+* Text.  
+* At least one conditional statement.         
+* A developed concept and techniques moving beyond the in-class demos.
+* The rest is up to you.    
+* You may use the previous assignments as a starting point, or begin a completely new sketch.   
+* Include as a comment at the top of your sketch: your name, title, any instructions for the user.    
+
+**Submit the sketch via DM again this week. Send a compressed .zip file which includes a folder labeled "SS4_TitleOfSketch" (for example, "SS4_UnicornDream"), containing the .pde file of matching name ("SS4_UnicornDream.pde").** (We are pushing GitHub set up to next week when we are back to our regular twice-weekly meet ups and less constrained for time.)
+       
+
+### What We Looked at  
+
+  
+  
