@@ -27,6 +27,6 @@ Building upon your chosen theme, create a responsive sketch in Processing includ
        
 
 ### What We Looked at  
-
+[Short video feature from Wired](https://www.wired.com/video/watch/obsessed-how-this-guy-uses-machine-learning-to-create-installations) about [Refik Anadol](https://refikanadol.com/) 
   
   
