@@ -20,7 +20,9 @@ Building upon your chosen theme, create a responsive sketch in Processing includ
 * A developed concept and techniques moving beyond the in-class demos.
 * The rest is up to you.    
 * You may use the previous assignments as a starting point (and develop it much further), or begin a completely new sketch.   
-* Include as a comment at the top of your sketch: your name, title, any instructions for the user.          
+* Include as a comment at the top of your sketch: your name, title, any instructions for the user.    
+  
+For an extra (optional) challenge, create one or more user-defined functions with a return type other than "void".
 
 **Push to your GitHub Repo before the beginning of class on Monday, 3/7 as SS5_[Title] (making sure that the names of the folder and .pde file match exactly.** (We will review GitHub set up this Wednesday- more details will be posted here soon.)  
  
