@@ -24,13 +24,12 @@ Building upon your chosen theme, create a responsive sketch in Processing includ
   
 For an extra (optional) challenge, create one or more user-defined functions with a return type other than "void".
 
-**Push to your GitHub Repo before the beginning of class on Monday, 3/7 as SS5_[Title] (making sure that the names of the folder and .pde file match exactly.** (We will review GitHub set up this Wednesday-- see details below.)  
+**~Push to your GitHub Repo~ DM your assignment to me before the beginning of class on Monday, 3/7 as SS5_[Title] (making sure that the names of the folder and .pde file match exactly.** ~(We will review GitHub set up this Wednesday-- see details below.)~  
 
-### Getting Set Up on GitHub
-Refer to this [GitHub setup doc here](https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Spring2022/wiki/Getting-Set-Up-with-GitHub). For next week (3/7), you should have 5 folders in your repository (SS1_title, SS2_title, SS3_title, SS4_title, SS5_title) containing all assignments due until this point. Moving forward, all assignments should be pushed to your GitHub repository before the beginning of each class, not submitted via DM. If you are having major trouble with GitHub, then submit the assignment to me via DM as a last resort (and get in touch with our CLT Maci for extra help in getting set up). 
+~### Getting Set Up on GitHub
+Refer to this [GitHub setup doc here](https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Spring2022/wiki/Getting-Set-Up-with-GitHub). For next week (3/7), you should have 5 folders in your repository (SS1_title, SS2_title, SS3_title, SS4_title, SS5_title) containing all assignments due until this point. Moving forward, all assignments should be pushed to your GitHub repository before the beginning of each class, not submitted via DM. If you are having major trouble with GitHub, then submit the assignment to me via DM as a last resort (and get in touch with our CLT Maci for extra help in getting set up).~ (Update: We will do this next week!) 
 
  
  
-## What We Looked at    
-_coming soon_
+
  
