@@ -14,7 +14,7 @@ Section 13-2: Modulus (Pages 234-235)
 
 ### **Short Study #6: Arrays and Timing**
 Building upon your chosen theme, create a responsive sketch in Processing including:      
-* At least one array.  
+* At least one array.  **[Update: extra credit for implementing an array by Monday. Otherwise array requirement due by next Wednesday.]** 
 * At least two original user-defined functions (defined outside of void draw()).     
 * A timed event using millis().   
 * At least one conditional statement.   
