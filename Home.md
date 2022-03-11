@@ -25,7 +25,21 @@ _Find details on Slack for accessing our Zoom meetings._
 [Week 6 (3.14)](https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Spring2022/wiki/Week-6-(3.7)) 
   
 ## Student Repos:  
-_Coming soon._
+Priya   
+Dorte   
+Thomas  
+Keyon  
+[Tariq](https://github.com/TariqHinds/ins-n-outs_THinds)   
+Kevin 
+Shaian   
+[Cordell](https://github.com/Csummors/InsAndOuts_Cordell)  
+James  
+[Yinglian](https://github.com/yinglianliu/InsAndOuts_Yinglian)   
+Mohamed   
+[Elijah](https://github.com/ElijahMoyd/InsAndOuts_Elijah)    
+Alyona   
+Nicholas  
+[Pablo](https://github.com/Pablo784/InsAndOuts_Pablo)  
 
 
     
