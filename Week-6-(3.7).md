@@ -28,6 +28,6 @@ Building upon your chosen theme, create a responsive sketch in Processing includ
 ### Getting Set Up on GitHub
 Refer to this [GitHub setup doc here](https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Spring2022/wiki/Getting-Set-Up-with-GitHub). For next week (3/14), you should have 6 folders in your repository (SS1_title, SS2_title, SS3_title, SS4_title, SS5_title, SS6_title) containing all assignments due until this point. Moving forward, all assignments should be pushed to your GitHub repository before the beginning of each class, not submitted via DM. If you are having major trouble with GitHub, then submit the assignment to me via DM as a last resort (and get in touch with our CLT Maci for extra help in getting set up).
  
-## What We Looked at    
-_coming soon_
+## What We Looked at     
+[Voice Tunnel (architectural scale)](https://www.lozano-hemmer.com/voice_tunnel.php) and [Voice Array(sculptural scale)](https://www.lozano-hemmer.com/voice_array.php) by [Rafael Lozano Hemmer](https://www.lozano-hemmer.com).
  
