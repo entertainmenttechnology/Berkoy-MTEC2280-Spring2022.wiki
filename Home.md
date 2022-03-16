@@ -26,19 +26,19 @@ _Find details on Slack for accessing our Zoom meetings._
 [Midterm Project](https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Spring2022/wiki/Midterm-Project)   
   
 ## Student Repos:  
-Priya   
-Dorte   
+[Priya](https://github.com/pbgm5/Processing-MTECH2280)       
+[Dorte](https://github.com/DorteBA/InsAndOuts_Dorte)      
 Thomas  
-Keyon  
+[Keyon](gitHub.com/Keyon19/InsandOuts_Keyon)    
 [Tariq](https://github.com/TariqHinds/ins-n-outs_THinds)   
 Kevin 
-Shaian   
+[Shaian](https://github.com/Alam1998/InsAndOuts_Shaian)     
 [Cordell](https://github.com/Csummors/InsAndOuts_Cordell)  
-James  
+[James](https://github.com/jamesleee14/InsAndOuts_James)  
 [Yinglian](https://github.com/yinglianliu/InsAndOuts_Yinglian)   
 Mohamed   
 [Elijah](https://github.com/ElijahMoyd/InsAndOuts_Elijah)    
-Alyona   
+[Alyona](https://github.com/alyona-ra/InsAndOuts_Alyona)   
 Nicholas  
 [Pablo](https://github.com/Pablo784/InsAndOuts_Pablo)  
 
