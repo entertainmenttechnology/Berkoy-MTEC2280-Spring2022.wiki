@@ -28,10 +28,10 @@ _Find details on Slack for accessing our Zoom meetings._
 ## Student Repos:  
 [Priya](https://github.com/pbgm5/Processing-MTECH2280)       
 [Dorte](https://github.com/DorteBA/InsAndOuts_Dorte)      
-Thomas  
+[Thomas](https://github.com/soulstee/InsAndOuts_Thomas)    
 [Keyon](gitHub.com/Keyon19/InsandOuts_Keyon)    
 [Tariq](https://github.com/TariqHinds/ins-n-outs_THinds)   
-Kevin 
+Kevin   
 [Shaian](https://github.com/Alam1998/InsAndOuts_Shaian)     
 [Cordell](https://github.com/Csummors/InsAndOuts_Cordell)  
 [James](https://github.com/jamesleee14/InsAndOuts_James)  
