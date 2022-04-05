@@ -25,7 +25,8 @@ _Find details on Slack for accessing our Zoom meetings._
 [Week 6 (3.14)](https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Spring2022/wiki/Week-6-(3.7))   
 [Midterm Project](https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Spring2022/wiki/Midterm-Project)     
 [OOP Extra Credit (3.30)](https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Spring2022/wiki/Extra-Credit-OOP-(3.30))    
-[Week 10 (4.4)](https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Spring2022/wiki/Week-10-(4.4)) 
+[Week 10 part 1 (4.4)](https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Spring2022/wiki/Week-10-(4.4))   
+[Week 10 part 2 (4.6)](https://github.com/entertainmenttechnology/Berkoy-MTEC2280-Spring2022/wiki/Week-10-part-2-(4.6)) 
   
 ## Student Repos:  
 [Priya](https://github.com/pbgm5/Processing-MTECH2280)       
