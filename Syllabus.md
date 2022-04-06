@@ -223,7 +223,7 @@ TECHNIQUE
 * Reading and controlling with switches 
 * Review electronics basics and terminology
   
-**WEEK 10: M 4/4 (IN PERSON) + W 4/6 (IN PERSON)**     
+**WEEK 10: M 4/4 (~IN PERSON~ ZOOM) + W 4/6 (~IN PERSON~ ZOOM)**     
 TOPIC
 * Sensitive Objects: Sensor Lab 
 
