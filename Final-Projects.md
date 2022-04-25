@@ -59,7 +59,7 @@ _AKA Getting Creative in Your Home Lab_
   
 **General Fab Tips with Everyday Materials and Tools**  
 * Check out this guide on [Cardboard Fundamentals](https://learn.adafruit.com/cardboard-fundamentals/overview).  
-* Consider found objects for enclosures, like the ones towards the bottom of this [enclosure inspiration list](https://itp.nyu.edu/fab/intro_fab/week-4-enclosures/).      
+* Consider found objects for enclosures.      
 * Attach lightweight objects to [plastic horns](https://www.adafruit.com/product/4250) that snap onto servo motors. Use materials such as paper, cardboard, thin plastic, or fabric; and attach using thin gauge wire, thread, fishing wire, tape, or glue.       
   
   
