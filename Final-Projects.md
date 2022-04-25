@@ -20,7 +20,7 @@ Want to explore a new sensor outside of your kit? Consider a [tilt sensor](https
 
        
 **But what should I make???:**    
-This project should be driven by your interests! It can be practical, design-driven, art-driven, absurd... it's up to you to drive it. Some ideas might include: a custom, sensor-based controller for interactive visuals or a simple game in Processing; an object-based controller for sound or video (output via Processing); or a standalone interactive object or sculpture. Consider found objects and cheap materials around you, including cardboard, fabric, plastic food containers, etc. Here's [a link to a range of enclosure ideas](https://itp.nyu.edu/fab/intro_fab/week-4-enclosures/) from our friends at NYU. Consider using your home environment (embedding sensors to make an interactive door, chair, mirror, kitchen table, etc.) You may build off of your midterm or a prior short study for this project.   
+This project should be driven by your interests! It can be practical, design-driven, art-driven, absurd... it's up to you to drive it. Some ideas might include: a custom, sensor-based controller for interactive visuals or a simple game in Processing; an object-based controller for sound or video (output via Processing); or a standalone interactive object or sculpture. Consider found objects and cheap materials around you, including cardboard, fabric, plastic food containers, etc. Consider using your home environment (embedding sensors to make an interactive door, chair, mirror, kitchen table, etc.) You may build off of your midterm or a prior short study for this project.   
 
 ## To Include in Your Proposal (**Due Monday 5/2**):   
 _ALL of the items below must be complete for the proposal to receive a green light:_ 
