@@ -251,7 +251,7 @@ TECHNIQUE
 * Serial communication from Processing to Arduino  
      
 
-**WEEK 13: M 5/2 (ZOOM) + W 5/4 (IN PERSON) **    
+**WEEK 13: M 5/2 (ZOOM) + W 5/4 (~IN PERSON~ ZOOM)**    
 TOPIC     
 * Design Mission: Multi-Sensor Implementation  
 * Serial Communication, Continued          
